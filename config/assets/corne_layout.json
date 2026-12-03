@@ -1,0 +1,308 @@
+[
+  {
+    "name": "Corne v3"
+  },
+  [
+    {
+      "x": 3,
+      "t": "#11930a\n#388ae2\n#d33242\n#000000",
+      "fa": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    "\n#\n3\n\nBLE\n\n\n\n\nE",
+    {
+      "x": 6.625,
+      "fa": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    "UgEff\n*\n8\n\n\n\n\n\n\nI"
+  ],
+  [
+    {
+      "y": -0.875,
+      "x": 2
+    },
+    "\n@\n2\n\n\n\n\n\n\nW",
+    {
+      "x": 1
+    },
+    "\n$\n4\n\nUSB\n\n\n\n\nR"
+  ],
+  [
+    {
+      "y": -0.995,
+      "x": 9.625
+    },
+    "UgTog\n&\n7\n\n\n\n\n\n\nU",
+    {
+      "x": 1
+    },
+    "Cyan\n(\n9\n\n\n\n\n\n\nO"
+  ],
+  [
+    {
+      "y": -0.8799999999999999,
+      "x": 5
+    },
+    "\n%\n5\n\n\n\n\n\n\nT",
+    {
+      "x": 2.625
+    },
+    "EPTog\n^\n6\n\n\n\n\n\n\nY"
+  ],
+  [
+    {
+      "y": -0.85,
+      "c": "#adadad"
+    },
+    "\n~\n`\n\n\n\n\n\n\nTab",
+    {
+      "c": "#cccccc"
+    },
+    "\n!\n1\n\nBtLdr\n\n\n\n\nQ",
+    {
+      "x": 10.625
+    },
+    "\n)\n0\n\n\n\n\n\n\nP",
+    {
+      "c": "#adadad"
+    },
+    "\nDel\n\n\n\n\n\n\n\nBksp"
+  ],
+  [
+    {
+      "y": -0.3999999999999999,
+      "x": 3,
+      "c": "#cccccc",
+      "t": "#11930a\n#388ae2\n#d33242\n#000000\n\n\n#7a7a7a\n#7a7a7a",
+      "fa": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "\nF3\n\n<i class='kb kb-Multimedia-Volume-Up-2'></i>\nBT 2\n\n&diams;\n\n\nD",
+    {
+      "x": 6.625
+    },
+    "Sat+\n+\n=\n🠉\nColemak\n\n\n&diams;\n\nK"
+  ],
+  [
+    {
+      "y": -0.875,
+      "x": 2
+    },
+    "\nF2\n\n<i class='kb kb-Multimedia-Volume-Down-2'></i>\nBT 1\n\n<i class='fa fa-angle-up'></i>\n\n\nS",
+    {
+      "x": 1,
+      "n": true
+    },
+    "\nF4\n\n<i class='kb kb-Multimedia-Volume-Up-2'></i>\nBT 3\n\n<i class='mss mss-Unicode-Option-3'></i>\n\n\nF"
+  ],
+  [
+    {
+      "y": -0.9950000000000001,
+      "x": 9.625,
+      "n": true
+    },
+    "Hue+\n_\n-\n🠋\nQWERTY\n\n\n<i class='mss mss-Unicode-Option-3'></i>\n\nJ",
+    {
+      "x": 1
+    },
+    "Brt+\n{\n[\n🠊\nUgShow\n\n\n<i class='fa fa-angle-up'></i>\n\nL"
+  ],
+  [
+    {
+      "y": -0.8799999999999999,
+      "x": 5,
+      "t": "#11930a\n#388ae2\n#d33242\n#000000"
+    },
+    "\nF5\nPgUp\n\n\n\n\n\n\nG",
+    {
+      "x": 2.625
+    },
+    "\nF6\nHome\n🠈\n\n\n\n\n\nH"
+  ],
+  [
+    {
+      "y": -0.8500000000000001,
+      "c": "#ce9916"
+    },
+    "RGB\nDel\nDel\nNav\nBTClr\n\n\n\n\nEsc",
+    {
+      "c": "#cccccc",
+      "t": "#11930a\n#388ae2\n#d33242\n#000000\n\n\n#7a7a7a\n#7a7a7a",
+      "fa": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "\nF1\n\n\nBT 0\n\n&uArr;\n\n\nA",
+    {
+      "x": 10.625
+    },
+    "Spd+\n}\n]\n\n\n\n\n&uArr;\n\n; :",
+    {
+      "t": "#11930a\n#388ae2\n#d33242\n#000000"
+    },
+    "\n|\n\\\n\n\n\n\n\n\n' \""
+  ],
+  [
+    {
+      "y": -0.3999999999999999,
+      "x": 3
+    },
+    "\nF9\n\n\n\n\n\n\n\nC",
+    {
+      "x": 6.625
+    },
+    "Sat-\n\n\n\nPrScr\n\n\n\n\n, <"
+  ],
+  [
+    {
+      "y": -0.875,
+      "x": 2
+    },
+    "\nF8\n\n\n\n\n\n\n\nX",
+    {
+      "x": 1
+    },
+    "\nF10\n\n\n\n\n\n\n\nV"
+  ],
+  [
+    {
+      "y": -0.9950000000000001,
+      "x": 9.625
+    },
+    "Hue-\n\n\n\nIns\n\n\n\n\nM",
+    {
+      "x": 1
+    },
+    "Brt-\n\n\n\nScLck\n\n\n\n\n. >"
+  ],
+  [
+    {
+      "y": -0.8799999999999999,
+      "x": 5
+    },
+    "\nF11\nPgDn\n\n\n\n\n\n\nB",
+    {
+      "x": 2.625
+    },
+    "\nF12\nEnd\n\n\n\n\n\n\nN"
+  ],
+  [
+    {
+      "y": -0.8500000000000001,
+      "c": "#adadad",
+      "t": "#000000",
+      "a": 5,
+      "fa": [
+        1,
+        1
+      ]
+    },
+    "\nCaps\n\n\nEPTog\n\nShift",
+    {
+      "c": "#cccccc",
+      "t": "#11930a\n#388ae2\n#d33242\n#000000",
+      "a": 4
+    },
+    "\nF7\n\n\n\n\n\n\n\nZ",
+    {
+      "x": 10.625
+    },
+    "Spd-\n\n\n\nPause\n\n\n\n\n/ ?",
+    {
+      "c": "#ce9916",
+      "t": "#000000",
+      "a": 7,
+      "f": 3
+    },
+    "<i class='kb kb-Return-2'></i>"
+  ],
+  [
+    {
+      "y": -0.1499999999999999,
+      "x": 3.5,
+      "c": "#adadad",
+      "f": 3
+    },
+    "Super",
+    {
+      "x": 5.625,
+      "t": "#11930a\n#388ae2\n#d33242\n#000000",
+      "a": 4
+    },
+    "\n<i class='kb kb-Multimedia-Play'></i>\n\n\n\n\n\n\n\nAlt"
+  ],
+  [
+    {
+      "r": 15,
+      "rx": 4.75,
+      "ry": 2.5,
+      "y": 0.75,
+      "x": 0.25,
+      "t": "#000000",
+      "a": 7,
+      "f": 3
+    },
+    "Alt"
+  ],
+  [
+    {
+      "r": 30,
+      "rx": 6.5,
+      "ry": 4.4,
+      "y": -0.9000000000000004,
+      "x": -0.75,
+      "c": "#388ae2",
+      "f": 3,
+      "h": 1.5
+    },
+    "Space<br>&dArr;\n\n\n\nAdj<i class='kb kb-Arrows-Right'></i>"
+  ],
+  [
+    {
+      "r": -30,
+      "rx": 3,
+      "ry": 4,
+      "y": 2,
+      "x": 4,
+      "c": "#d33242",
+      "f": 3,
+      "h": 1.5
+    },
+    "Enter<br>&uArr;\n\n\n\n<i class='kb kb-Arrows-Left'></i>Adj"
+  ],
+  [
+    {
+      "r": -15,
+      "rx": 9.25,
+      "ry": 5,
+      "y": -1.5,
+      "c": "#adadad",
+      "t": "#11930a\n#388ae2\n#d33242\n#000000",
+      "a": 4
+    },
+    "\n<i class='kb kb-Multimedia-FastForward-End'></i>\n\n\n\n\n\n\n\nCtrl"
+  ]
+]
