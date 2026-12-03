@@ -6,7 +6,7 @@ Modifications for the [PandaKB Corne V3 Choc PCB Kit](https://pandakb.com/shop/p
 
 A layout that adapts my Planck/Preonic layout and adds a number of other ZMK features. Semper tinker!
 
-## Bulding / Flashing Instructions
+## Building / Flashing Instructions
 
 > Additonal instructions at [How to Flasch NICENANO Firmware | PandaKB](https://pandakb.com/guides/how-to-flash-nicenano-firmware/).
 
@@ -54,19 +54,16 @@ A layout that adapts my Planck/Preonic layout and adds a number of other ZMK fea
 
 #### Home Row Mods
 
-|   A    |   S   |  D   |  F   |     |  J   |  K   |   L   |   ;    |
-| :----: | :---: | :--: | :--: | :-: | :--: | :--: | :---: | :----: |
-| LShift | LCtrl | LGUI | LAlt |     | RAlt | RGUI | RCtrl | RShift |
+|   A    |   S   |    D    |    F     |     |    J     |    K    |   L   |   ;    |
+| :----: | :---: | :-----: | :------: | :-: | :------: | :-----: | :---: | :----: |
+| LShift | LCtrl |  LGUI   |   LAlt   |     |   RAlt   |  RGUI   | RCtrl | RShift |
+| &uArr; |   ^   | &diams; | &#x2325; |     | &#x2325; | &diams; |   ^   | &uArr; |
 
 ### Combos
 
 Held over from Nick Coutsos' ZMK [Keymap Editor](https://nickcoutsos.github.io/keymap-editor/) Demo board.
 
-<center>
-
 ![Combos image](assets/keymap_combos.png)
-
-</center>
 
 ## Bluetooth / USB
 
@@ -89,7 +86,7 @@ Data output control. [ZMK documentation](https://zmk.dev/docs/keymaps/behaviors/
 
 Each half is configured for 27 RGB LEDs (1-6 underglow, 7-27 per-key). [ZMK documenatation](https://zmk.dev/docs/keymaps/behaviors/power) indicates that external power via VCC can be cut off from the LEDs to save battery power, and that this is saved to flash storage and will persist restarts and firmware flashes.
 
->[!note] `UGCTL` = `LOWER`+`NAV`
+>`UGCTL` = `LOWER`+`NAV`
 
 - External Power Toggle `UGCTL+Y`
 - UG Toggle `UGCTL+U`
