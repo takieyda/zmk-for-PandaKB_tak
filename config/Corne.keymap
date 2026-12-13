@@ -236,7 +236,7 @@
             label = "CAPDANCE";
             #binding-cells = <0>;
             tapping-term-ms = <200>;
-            bindings = <&kp LSHFT>, <&kp CAPS>;
+            bindings = <&sk LSHFT>, <&kp CAPS>;
         };
 
         // Hold sends Shift; tapping delegates to capdance for sticky Shift or Caps Lock.
