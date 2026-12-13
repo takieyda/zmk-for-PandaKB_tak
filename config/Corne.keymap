@@ -241,7 +241,7 @@
 
         // Hold sends Shift; tapping delegates to capdance for sticky Shift or Caps Lock.
         shift_caps: shift_caps {
-            label = "SHIFT_STICKY_OR_CAPS_LOCK";
+            label = "SHIFT_OR_CAPS_LOCK";
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
             flavor = "hold-preferred";
