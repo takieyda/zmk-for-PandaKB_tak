@@ -260,7 +260,7 @@
         tri_layer_rgb_show {
             if-layers = <NAV LOWER>;
             then-layer = <UGCTL>;
-        }
+        };
     };
 
     keymap {
