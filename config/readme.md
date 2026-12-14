@@ -12,7 +12,7 @@ A layout that adapts my Planck/Preonic layout and adds a number of other ZMK fea
 
 ### Building Firmware
 
-1. Clone the repo
+1. Fork and clone the repo
 2. Modify files as desired
 3. Commit changes. Upon commit, GitHub workflow will build new firmware artifacts
 4. Download and extract artifacts ZIP archive
@@ -58,12 +58,6 @@ A layout that adapts my Planck/Preonic layout and adds a number of other ZMK fea
 | :----: | :---: | :-----: | :------: | :-: | :------: | :-----: | :---: | :----: |
 | LShift | LCtrl |  LGUI   |   LAlt   |     |   RAlt   |  RGUI   | RCtrl | RShift |
 | &uArr; |   ^   | &diams; | &#x2325; |     | &#x2325; | &diams; |   ^   | &uArr; |
-
-### Combos
-
-Held over from Nick Coutsos' ZMK [Keymap Editor](https://nickcoutsos.github.io/keymap-editor/) Demo board.
-
-![Combos image](assets/keymap_combos.png)
 
 ## Bluetooth / USB
 
