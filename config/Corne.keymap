@@ -279,7 +279,7 @@
             bindings = <
                 &kp TAB             &kp Q         &kp W         &kp E        &kp R        &kp T   &kp Y   &kp U        &kp I        &kp O         &kp P            &kp BSPC
                 &nrgbt NAVCLR ESC   &hml LSHFT A  &hml LCTRL S  &hml LGUI D  &hml LALT F  &kp G   &kp H   &hmr RALT J  &hmr RGUI K  &hmr RCTRL L  &hmr RSHFT SEMI  &kp SQT
-                &shift_caps LSHFT 0 &kp Z         &kp X         &kp C        &kp V        &kp B   &kp N   &kp M        &kp COMMA    &kp DOT       &kp FSLH         &kp RET
+                &capdance           &kp Z         &kp X         &kp C        &kp V        &kp B   &kp N   &kp M        &kp COMMA    &kp DOT       &kp FSLH         &kp RET
                 &kp LGUI  &kp LALT  &lrgbt LWRCLR SPACE  &rrgbt RSECLR SPACE  &kp RCTRL  &kp RALT
             >;
         };
@@ -343,13 +343,13 @@
             display-name = "Adjust";
             // -----------------------------------------------------------------------------------------
             // |      | BOOT|     | BLE | USB |     |   |     |     |     |     |     | DEL  |
-            // | BTCLR| BT 0| BT 1| BT 2| BT 3|     |   |     |QWERT|CLMAK|UGSHO|     |      |
+            // | BTCLR| BT 0| BT 1| BT 2| BT 3| BT 4|   |     |QWERT|CLMAK|UGSHO|     |      |
             // |EP_TOG|     |     |     |     |     |   |     | INS |PRSCR| SLCK|PAUSE|      |
             //                    |     |     |     |   |     |     |     |
             bindings = <
-                &trans             &bootloader   &trans        &out OUT_BLE   &out OUT_USB   &trans  &trans  &trans     &trans     &trans     &trans           &kp DEL
-                &bt BT_CLR         &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2   &bt BT_SEL 3   &trans  &trans  &to QWERT  &to CLMAK  &to UGSHO  &trans           &trans
-                &ext_power EP_TOG  &trans        &trans        &trans         &trans         &trans  &trans  &kp INS    &kp PSCRN  &kp SLCK   &kp PAUSE_BREAK  &trans
+                &trans             &bootloader   &trans        &out OUT_BLE   &out OUT_USB   &trans          &trans  &trans     &trans     &trans     &trans           &kp DEL
+                &bt BT_CLR         &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2   &bt BT_SEL 3   &bt BT_SEL 4    &trans  &to QWERT  &to CLMAK  &to UGSHO  &trans           &trans
+                &ext_power EP_TOG  &trans        &trans        &trans         &trans         &trans          &trans  &kp INS    &kp PSCRN  &kp SLCK   &kp PAUSE_BREAK  &trans
                 &trans  &trans  &trans  &trans  &trans  &trans
             >;
         };
