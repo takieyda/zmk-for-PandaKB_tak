@@ -187,18 +187,25 @@
             label = "CAPDANCE";
             #binding-cells = <0>;
             tapping-term-ms = <200>;
-            bindings = <&kp LSHFT>, <&kp CAPS>;
+            //bindings = <&kp LSHFT>, <&kp CAPS>;
+            bindings = <&mt LSHFT CAPS>, <&kp LCTRL>;
         };
 
-        // Hold sends Shift; tapping delegates to capdance for sticky Shift or Caps Lock.
-        // shift_caps: shift_caps {
-        //     label = "SHIFT_OR_CAPS_LOCK";
-        //     compatible = "zmk,behavior-hold-tap";
-        //     #binding-cells = <2>;
-        //     flavor = "hold-preferred";
-        //     tapping-term-ms = <200>;
-        //     bindings = <&kp>, <&capdance>;
-        // };
+        altctrl: altctrl {
+            compatible = "zmk,behavior-tap-dance";
+            label = "ALT_CTRL";
+            #binding-cells = <0>;
+            tapping-term-ms = <200>;
+            bindings = <&kp LALT>, <&kp LCTRL>;
+        };
+
+        ctrlalt: ctrlalt {
+            compatible = "zmk,behavior-tap-dance";
+            label = "CTRL_ALT";
+            #binding-cells = <0>;
+            tapping-term-ms = <200>;
+            bindings = <&kp LCTRL>, <&kp LALT>;
+        };
     };
 
     conditional_layers {
@@ -237,7 +244,7 @@
                 &nrgbt NAVCLR ESC   &hml LSHFT A  &hml LCTRL S  &hml LGUI D  &hml LALT F  &kp G   &kp H   &hmr RALT J  &hmr RGUI K  &hmr RCTRL L  &hmr RSHFT SEMI  &kp SQT
                 &capdance           &kp Z         &kp X         &kp C        &kp V        &kp B   &kp N   &kp M        &kp COMMA    &kp DOT       &kp FSLH         &kp RET
                 
-                &kp LGUI  &kp LALT  &lrgbt LWRCLR SPACE  &rrgbt RSECLR SPACE  &kp RCTRL  &kp RALT
+                &kp LGUI  &altctrl  &lrgbt LWRCLR SPACE  &rrgbt RSECLR SPACE  &ctrlalt  &kp RGUI
             >;
         };
 
@@ -254,7 +261,7 @@
                 &nrgbt NAVCLR ESC   &hml LSHFT A  &hml LCTRL R  &hml LGUI S  &hml LALT T  &kp D   &kp H   &hmr RALT N  &hmr RGUI E  &hmr RCTRL I  &hmr RSHFT O   &kp SQT
                 &capdance           &kp Z         &kp X         &kp C        &kp V        &kp B   &kp K   &kp M        &kp COMMA    &kp DOT       &kp FSLH       &kp RET
 
-                &kp LGUI  &kp LALT  &lrgbt LWRCLR SPACE  &rrgbt RSECLR SPACE  &kp RCTRL  &kp RALT
+                &kp LGUI  &altctrl  &lrgbt LWRCLR SPACE  &rrgbt RSECLR SPACE  &ctrlalt  &kp RGUI
             >;
         };
 
@@ -307,8 +314,8 @@
             // |EP_TOG|     |     |     |     |     |   |     | INS |PRSCR| SLCK|PAUSE|      |
             //                    |     |     |     |   |     |     |     |
             bindings = <
-                &trans             &bootloader   &trans        &out OUT_BLE   &out OUT_USB   &trans          &trans  &trans     &trans     &trans     &trans           &kp DEL
-                &bt BT_CLR         &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2   &bt BT_SEL 3   &bt BT_SEL 4    &trans  &to QWERT  &to CLMAK  &to UGSHO  &trans           &trans
+                &trans             &trans        &trans        &out OUT_BLE   &out OUT_USB   &trans          &trans  &trans     &trans     &trans     &trans           &kp DEL
+                &bt BT_CLR         &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2   &bt BT_SEL 3   &bt BT_SEL 4    &trans  &to QWERT  &to CLMAK  &trans     &trans           &trans
                 &ext_power EP_TOG  &trans        &trans        &trans         &trans         &trans          &trans  &kp INS    &kp PSCRN  &kp SLCK   &kp PAUSE_BREAK  &trans
 
                 &trans  &trans  &trans  &trans  &trans  &trans
@@ -324,9 +331,9 @@
             // |     |     |     |     |     |     |   |     |     |     |     |     |     |
             //                   |     |     |     |   |     |     |     |
             bindings = <
-                &trans  &trans  &trans        &trans        &trans  &trans  &trans  &trans  &trans  &trans  &trans  &kp DEL
-                &trans  &trans  &kp C_VOL_DN  &kp C_VOL_UP  &kp C_MUTE    &trans  &kp LEFT  &kp DOWN  &kp UP  &kp RIGHT   &trans    &trans
-                &trans  &trans  &trans        &trans        &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+                &trans  &trans  &trans        &trans        &trans      &trans  &trans    &trans    &trans  &trans     &trans  &kp DEL
+                &trans  &trans  &kp C_VOL_DN  &kp C_VOL_UP  &kp C_MUTE  &trans  &kp LEFT  &kp DOWN  &kp UP  &kp RIGHT  &trans  &trans
+                &trans  &trans  &trans        &trans        &trans      &trans  &trans    &trans    &trans  &trans     &trans  &trans
 
                 &trans  &trans  &trans  &trans  &trans  &trans
             >;
@@ -351,16 +358,16 @@
         };
 
         // Underglow test palette: hues sweep across columns; each row uses different saturation/brightness.
-        ug_show {
-            display-name = "UG Palette";
-            bindings = <
-                &rgb_ug RGB_COLOR_HSB(0,80,60)  &rgb_ug RGB_COLOR_HSB(20,80,60)  &rgb_ug RGB_COLOR_HSB(40,80,60)    &rgb_ug RGB_COLOR_HSB(60,80,60)   &rgb_ug RGB_COLOR_HSB(80,80,60)   &rgb_ug RGB_COLOR_HSB(100,80,60)    &rgb_ug RGB_COLOR_HSB(120,80,60)  &rgb_ug RGB_COLOR_HSB(140,80,60)  &rgb_ug RGB_COLOR_HSB(160,80,60)  &rgb_ug RGB_COLOR_HSB(180,80,60)  &rgb_ug RGB_COLOR_HSB(200,80,60)  &rgb_ug RGB_COLOR_HSB(220,80,60)
-                &rgb_ug RGB_COLOR_HSB(0,60,40)  &rgb_ug RGB_COLOR_HSB(20,60,40)  &rgb_ug RGB_COLOR_HSB(40,60,40)    &rgb_ug RGB_COLOR_HSB(60,60,40)   &rgb_ug RGB_COLOR_HSB(80,60,40)   &rgb_ug RGB_COLOR_HSB(100,60,40)    &rgb_ug RGB_COLOR_HSB(120,60,40)  &rgb_ug RGB_COLOR_HSB(140,60,40)  &rgb_ug RGB_COLOR_HSB(160,60,40)  &rgb_ug RGB_COLOR_HSB(180,60,40)  &rgb_ug RGB_COLOR_HSB(200,60,40)  &rgb_ug RGB_COLOR_HSB(220,60,40)
-                &rgb_ug RGB_COLOR_HSB(0,80,30)  &rgb_ug RGB_COLOR_HSB(20,80,30)  &rgb_ug RGB_COLOR_HSB(40,80,30)    &rgb_ug RGB_COLOR_HSB(60,80,30)   &rgb_ug RGB_COLOR_HSB(80,80,30)   &rgb_ug RGB_COLOR_HSB(100,80,30)    &rgb_ug RGB_COLOR_HSB(120,80,30)  &rgb_ug RGB_COLOR_HSB(140,80,30)  &rgb_ug RGB_COLOR_HSB(160,80,30)  &rgb_ug RGB_COLOR_HSB(180,80,30)  &rgb_ug RGB_COLOR_HSB(200,80,30)  &rgb_ug RGB_COLOR_HSB(220,80,30)
+        // ug_show {
+        //     display-name = "UG Palette";
+        //     bindings = <
+        //         &rgb_ug RGB_COLOR_HSB(0,80,60)  &rgb_ug RGB_COLOR_HSB(20,80,60)  &rgb_ug RGB_COLOR_HSB(40,80,60)    &rgb_ug RGB_COLOR_HSB(60,80,60)   &rgb_ug RGB_COLOR_HSB(80,80,60)   &rgb_ug RGB_COLOR_HSB(100,80,60)    &rgb_ug RGB_COLOR_HSB(120,80,60)  &rgb_ug RGB_COLOR_HSB(140,80,60)  &rgb_ug RGB_COLOR_HSB(160,80,60)  &rgb_ug RGB_COLOR_HSB(180,80,60)  &rgb_ug RGB_COLOR_HSB(200,80,60)  &rgb_ug RGB_COLOR_HSB(220,80,60)
+        //         &rgb_ug RGB_COLOR_HSB(0,60,40)  &rgb_ug RGB_COLOR_HSB(20,60,40)  &rgb_ug RGB_COLOR_HSB(40,60,40)    &rgb_ug RGB_COLOR_HSB(60,60,40)   &rgb_ug RGB_COLOR_HSB(80,60,40)   &rgb_ug RGB_COLOR_HSB(100,60,40)    &rgb_ug RGB_COLOR_HSB(120,60,40)  &rgb_ug RGB_COLOR_HSB(140,60,40)  &rgb_ug RGB_COLOR_HSB(160,60,40)  &rgb_ug RGB_COLOR_HSB(180,60,40)  &rgb_ug RGB_COLOR_HSB(200,60,40)  &rgb_ug RGB_COLOR_HSB(220,60,40)
+        //         &rgb_ug RGB_COLOR_HSB(0,80,30)  &rgb_ug RGB_COLOR_HSB(20,80,30)  &rgb_ug RGB_COLOR_HSB(40,80,30)    &rgb_ug RGB_COLOR_HSB(60,80,30)   &rgb_ug RGB_COLOR_HSB(80,80,30)   &rgb_ug RGB_COLOR_HSB(100,80,30)    &rgb_ug RGB_COLOR_HSB(120,80,30)  &rgb_ug RGB_COLOR_HSB(140,80,30)  &rgb_ug RGB_COLOR_HSB(160,80,30)  &rgb_ug RGB_COLOR_HSB(180,80,30)  &rgb_ug RGB_COLOR_HSB(200,80,30)  &rgb_ug RGB_COLOR_HSB(220,80,30)
                 
-                &to QWERT  &to QWERT  &to QWERT  &to QWERT  &to QWERT  &to QWERT
-            >;
-        };
+        //         &to QWERT  &to QWERT  &to QWERT  &to QWERT  &to QWERT  &to QWERT
+        //     >;
+        // };
 
         // Extra layers for ZMK Studio if wanting to add
         extra1 {
