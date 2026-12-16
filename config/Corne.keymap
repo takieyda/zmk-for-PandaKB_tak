@@ -186,7 +186,7 @@
             compatible = "zmk,behavior-tap-dance";
             label = "CAPDANCE";
             #binding-cells = <0>;
-            tapping-term-ms = <200>;
+            tapping-term-ms = <280>;
             //bindings = <&kp LSHFT>, <&kp CAPS>;
             bindings = <&mt LSHFT CAPS>, <&kp LCTRL>;
         };
@@ -195,7 +195,7 @@
             compatible = "zmk,behavior-tap-dance";
             label = "ALT_CTRL";
             #binding-cells = <0>;
-            tapping-term-ms = <200>;
+            tapping-term-ms = <280>;
             bindings = <&kp LALT>, <&kp LCTRL>;
         };
 
@@ -203,7 +203,7 @@
             compatible = "zmk,behavior-tap-dance";
             label = "CTRL_ALT";
             #binding-cells = <0>;
-            tapping-term-ms = <200>;
+            tapping-term-ms = <280>;
             bindings = <&kp LCTRL>, <&kp LALT>;
         };
     };
