@@ -182,13 +182,13 @@
         };
 
         // One tap applies sticky Shift; a double tap sends Caps Lock.
-        capdance: capdance {
+        shftctrl: shftctrl {
             compatible = "zmk,behavior-tap-dance";
-            label = "CAPDANCE";
+            label = "Shft_Ctrl";
             #binding-cells = <0>;
-            tapping-term-ms = <200>;
+            tapping-term-ms = <280>;
             //bindings = <&kp LSHFT>, <&kp CAPS>;
-            bindings = <&mt LSHFT CAPS>, <&kp LCTRL>;
+            bindings = <&kp LSHFT>, <&kp LCTRL>;
         };
 
         altctrl: altctrl {
@@ -276,7 +276,7 @@
             bindings = <
                 &kp TILDE  &kp EXCL  &kp AT  &kp HASH  &kp DLLR  &kp PRCNT  &kp CARET  &kp AMPS   &kp ASTRK  &kp LPAR  &kp RPAR  &kp DEL
                 &kp DEL    &kp F1    &kp F2  &kp F3    &kp F4    &kp F5     &kp F6     &kp UNDER  &kp PLUS   &kp LBRC  &kp RBRC  &kp PIPE
-                &trans     &kp F7    &kp F8  &kp F9    &kp F10   &kp F11    &kp F12    &trans     &trans     &trans    &trans    &trans
+                &kp CAPS     &kp F7    &kp F8  &kp F9    &kp F10   &kp F11    &kp F12    &trans     &trans     &trans    &trans    &trans
 
                 &trans  &trans  &trans  &rrgbt ADJCLR SPACE  &kp C_NEXT  &kp C_PP
             >;
