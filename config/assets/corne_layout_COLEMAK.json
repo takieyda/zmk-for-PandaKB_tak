@@ -5,13 +5,8 @@
   [
     {
       "x": 3,
-      "t": "#11930a\n#388ae2\n#d33242\n#000000",
-      "fa": [
-        0,
-        1,
-        1,
-        0
-      ]
+      "t": "#11930a\n#388ae2\n#d33242\n\n\n\n#7a7a7a\n#7a7a7a",
+      "f2": 1
     },
     "\n#\n3\n\nBLE\n\n\n\n\nF",
     {
@@ -19,8 +14,7 @@
       "fa": [
         1,
         1,
-        1,
-        0
+        1
       ]
     },
     "UgEff\n*\n8\n\n\n\n\n\n\nU"
@@ -67,28 +61,27 @@
     {
       "c": "#cccccc"
     },
-    "\n!\n1\n\nBtLdr\n\n\n\n\nQ",
+    "\n!\n1\n\n\n\n\n\n\nQ",
     {
       "x": 10.625
     },
     "\n)\n0\n\n\n\n\n\n\n; :",
     {
-      "c": "#adadad"
-    },
-    "\nDel\n\n\n\n\n\n\n\nBksp"
-  ],
-  [
-    {
-      "y": -0.3999999999999999,
-      "x": 3,
-      "c": "#cccccc",
-      "t": "#11930a\n#388ae2\n#d33242\n#000000\n\n\n#7a7a7a\n#7a7a7a",
+      "c": "#adadad",
       "fa": [
         1,
         1,
         1,
         1
       ]
+    },
+    "\nDel\n\nDel\nDel\n\n\n\n\nBksp"
+  ],
+  [
+    {
+      "y": -0.3999999999999999,
+      "x": 3,
+      "c": "#cccccc"
     },
     "\nF3\n\n<i class='kb kb-Multimedia-Volume-Up-2'></i>\nBT 2\n\n&diams;\n\n\nS",
     {
@@ -118,15 +111,14 @@
     {
       "x": 1
     },
-    "Brt+\n{\n[\n🠊\nUgShow\n\n\n<i class='fa fa-angle-up'></i>\n\nI"
+    "Brt+\n{\n[\n🠊\n\n\n\n<i class='fa fa-angle-up'></i>\n\nI"
   ],
   [
     {
       "y": -0.8799999999999999,
-      "x": 5,
-      "t": "#11930a\n#388ae2\n#d33242\n#000000"
+      "x": 5
     },
-    "\nF5\nPgUp\n\n\n\n\n\n\nD",
+    "\nF5\nPgUp\n\nBT 4\n\n\n\n\nD",
     {
       "x": 2.625
     },
@@ -140,7 +132,6 @@
     "RGB\nDel\nDel\nNav\nBTClr\n\n\n\n\nEsc",
     {
       "c": "#cccccc",
-      "t": "#11930a\n#388ae2\n#d33242\n#000000\n\n\n#7a7a7a\n#7a7a7a",
       "fa": [
         1,
         1,
@@ -148,11 +139,7 @@
         1,
         0,
         0,
-        2,
-        0,
-        0,
-        0,
-        0
+        2
       ]
     },
     "\nF1\n\n\nBT 0\n\n&uArr;\n\n\nA",
@@ -160,9 +147,6 @@
       "x": 10.625
     },
     "Spd+\n}\n]\n\n\n\n\n&uArr;\n\nO",
-    {
-      "t": "#11930a\n#388ae2\n#d33242\n#000000"
-    },
     "\n|\n\\\n\n\n\n\n\n\n' \""
   ],
   [
@@ -213,18 +197,28 @@
     {
       "y": -0.8500000000000001,
       "c": "#adadad",
-      "t": "#000000",
-      "a": 5,
       "fa": [
         1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
         1
       ]
     },
-    "\nCaps\n\n\nEPTog\n\nShift",
+    "EPTog\n⇪\n\n\nEPTog\n\n\n\n\nShift\nCtrl",
     {
       "c": "#cccccc",
-      "t": "#11930a\n#388ae2\n#d33242\n#000000",
-      "a": 4
+      "fa": [
+        1,
+        1,
+        1
+      ]
     },
     "\nF7\n\n\n\n\n\n\n\nZ",
     {
@@ -249,10 +243,15 @@
     "Super",
     {
       "x": 5.625,
-      "t": "#11930a\n#388ae2\n#d33242\n#000000",
-      "a": 4
+      "t": "#11930a\n#388ae2\n#d33242\n\n\n\n#7a7a7a\n#7a7a7a",
+      "a": 4,
+      "fa": [
+        1,
+        0,
+        0
+      ]
     },
-    "\n<i class='kb kb-Multimedia-Play'></i>\n\n\n\n\n\n\n\nAlt"
+    "\n<i class='kb kb-Multimedia-Play'></i>\n<i class='kb kb-Multimedia-Play'></i>\n\n\n\n\n\n\nSuper"
   ],
   [
     {
@@ -262,10 +261,13 @@
       "y": 0.75,
       "x": 0.25,
       "t": "#000000",
-      "a": 7,
-      "f": 3
+      "a": 5,
+      "fa": [
+        1,
+        1
+      ]
     },
-    "Alt"
+    "\nCtrl\n\n\n\n\nAlt"
   ],
   [
     {
@@ -275,6 +277,7 @@
       "y": -0.9000000000000004,
       "x": -0.75,
       "c": "#388ae2",
+      "a": 7,
       "f": 3,
       "h": 1.5
     },
@@ -291,7 +294,7 @@
       "f": 3,
       "h": 1.5
     },
-    "Enter<br>&uArr;\n\n\n\n<i class='kb kb-Arrows-Left'></i>Adj"
+    "Space<br>&uArr;\n\n\n\n<i class='kb kb-Arrows-Left'></i>Adj"
   ],
   [
     {
@@ -300,9 +303,22 @@
       "ry": 5,
       "y": -1.5,
       "c": "#adadad",
-      "t": "#11930a\n#388ae2\n#d33242\n#000000",
-      "a": 4
+      "t": "#11930a\n#388ae2\n#d33242\n\n\n\n#7a7a7a\n#7a7a7a",
+      "a": 4,
+      "fa": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
     },
-    "\n<i class='kb kb-Multimedia-FastForward-End'></i>\n\n\n\n\n\n\n\nCtrl"
+    "\n<i class='kb kb-Multimedia-FastForward-End'></i>\n<i class='kb kb-Multimedia-FastForward-End'></i>\n\n\n\n\n\n\nCtrl\nAlt"
   ]
 ]
