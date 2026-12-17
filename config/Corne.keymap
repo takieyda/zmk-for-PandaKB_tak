@@ -186,7 +186,7 @@
             compatible = "zmk,behavior-tap-dance";
             label = "CAPDANCE";
             #binding-cells = <0>;
-            tapping-term-ms = <250>;
+            tapping-term-ms = <225>;
             //bindings = <&kp LSHFT>, <&kp CAPS>;
             bindings = <&mt LSHFT CAPS>, <&kp LCTRL>;
         };
